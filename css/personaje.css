@@ -1,0 +1,112 @@
+body {
+    background-color: #111827;
+    color: white;
+    padding: 20px;
+}
+
+.contenedorPrincipal {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+
+.tarjetaDetalle {
+    background-color: #1f2937;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.seccionPrincipal {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.imagenGrande {
+    width: 300px;
+    height: 500px;
+    border-radius: 10px;
+    background-color: #424c5a;
+}
+
+.infoPrincipal {
+    flex: 1;
+}
+
+.informacionPrincipal h1 {
+    color: white;
+    margin-top: 0;
+    font-size: 36px;
+}
+
+.informacionPrincipal h2 {
+    color: white;
+    font-size: 24px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.informacionPrincipal p {
+    color: white;
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 10px 0;
+}
+
+.datos {
+    background-color: #272b33;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 10px 0;
+}
+
+.seccionTransformaciones {
+    margin-top: 30px;
+}
+
+.seccionTransformaciones h2 {
+    color: white;
+    text-align: center;
+    font-size: 28px;
+}
+
+.contenedorTransformaciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.tarjetaTransformacion {
+    background-color: #111827;
+    width: 150px;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.tarjetaTransformacion:hover {
+    transform: scale(1.05);
+}
+
+.imagenTransformacion {
+    width: 100%;
+    height: 200px;
+    border-radius: 8px;
+    background-color: #111827;
+}
+
+.tarjetaTransformacion h3 {
+    color: white;
+    font-size: 14px;
+    margin: 10px 0 5px 0;
+}
+
+.tarjetaTransformacion p {
+    color: white;
+    font-size: 12px;
+}
+
+
